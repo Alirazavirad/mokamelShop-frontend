@@ -1,0 +1,41 @@
+.top{
+    display: flex;
+    align-items: center;
+}
+.title{
+    border-bottom: 1px solid #f1f2f4;
+}
+.body{
+    padding-bottom: 15px;
+    border-bottom: 1px solid #f1f2f4; 
+}
+.all{
+    border-top: 2px solid #f1f2f4;  
+    padding-top: 15px;
+}
+@media (min-width : 300px){
+    .name{
+        font-size: 10px !important;
+        width: 7rem !important;
+    }
+    .title{
+        gap: 10px !important;
+    }
+    .dot{
+        padding-bottom: 1rem;
+        font-size: 10px;
+    }
+}
+@media (min-width : 1200px){
+    .name{
+        font-size: 15px !important;
+        width: 10rem !important;
+    }
+    .title{
+        gap: 20px !important;
+    }
+    .dot{
+        padding-bottom: 1rem;
+        font-size: 10px;
+    }
+}

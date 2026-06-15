@@ -1,0 +1,17 @@
+@media (min-width: 300px) {
+  .tb2 {
+    display: block !important;
+  }
+  .tb1 {
+    display: none !important;
+  }
+}
+@media (min-width: 1200px) {
+  .tb1 {
+    display: block !important;
+  }
+  .tb2 {
+    display: none !important;
+  }
+
+}

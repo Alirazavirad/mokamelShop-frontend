@@ -1,0 +1,38 @@
+.input{
+    display: flex;
+    border-bottom: 1px solid #eee;
+    width: 60%;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 1rem;
+    padding-right: 1rem;
+    padding-top: 1rem;
+
+}
+.input input{
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid #555;
+}
+@media (min-width : 300px){
+    .input{
+        display: block !important;
+        width: 100%;
+    }
+    .input label {
+        display: block !important;
+    }
+    .input input {
+        width: 80% !important;
+        margin-top: 10px;
+    }
+}
+@media (min-width : 1200px){
+    .input{
+        display: flex !important;
+        width: 60%;
+    }
+    .input input {
+        width: 50% !important;
+    }
+}

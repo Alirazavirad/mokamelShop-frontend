@@ -1,0 +1,17 @@
+.back{
+    width: 374px;
+    border: 1px solid #e2d9d9;
+    height: 350px;
+    border-radius: 20px;
+}
+.img{
+    width: 100%;
+    border-radius: 5px;
+    object-fit: cover;
+}
+.img2{
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    object-fit: cover; 
+}

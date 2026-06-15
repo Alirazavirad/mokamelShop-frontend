@@ -1,0 +1,23 @@
+.prof {
+  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 45.6px;
+  border-radius: 15px;
+  margin-top: 30px;
+  margin-left: 1rem;
+}
+@media (min-width : 300px){
+  .tb1{
+    display: none !important;
+  }
+  .tb2{
+    display: block !important;
+  }
+
+}
+@media (min-width : 1200px){
+  .tb1{
+    display: block !important;
+  }
+  .tb2{
+    display: none !important;
+  }
+}

@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+@font-face {
+  font-family: "iransans";
+  font-style: normal;
+  font-weight: 400;
+  src:
+    url("/fonts/iransans/fa-Iran-sans-web-bold.woff2") format("woff2"),
+    /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+      url("/fonts/iransans/fa-Iran-sans-web-bold.woff2") format("truetype");
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  overflow-x: hidden !important;
+  font-family: "iransans" !important
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+li {
+  list-style: none !important
+}
+a {
+  text-decoration: none !important;
+  color: black !important;
+}

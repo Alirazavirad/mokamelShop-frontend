@@ -1,0 +1,16 @@
+.pr {
+  box-shadow: rgba(240, 46, 170, 0.4) 5px 5px, rgba(240, 46, 170, 0.3) 10px 10px,
+    rgba(240, 46, 170, 0.2) 15px 15px, rgba(240, 46, 170, 0.1) 20px 20px,
+    rgba(240, 46, 170, 0.05) 25px 25px;
+    margin-bottom: 10px;
+}
+@media (min-width : 300px) {
+  .pre{
+    width: 100% !important;
+  }
+}
+@media (min-width : 1200px) {
+  .pre{
+    width: 33.3% !important;
+  }
+}

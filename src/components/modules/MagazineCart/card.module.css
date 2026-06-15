@@ -1,0 +1,10 @@
+@media (min-width : 300px){
+    .all{
+        width: 95% !important;
+    }
+}
+@media (min-width : 1200px){
+    .all{
+        width: 32% !important;
+    }
+}

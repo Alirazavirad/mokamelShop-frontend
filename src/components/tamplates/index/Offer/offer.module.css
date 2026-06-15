@@ -1,0 +1,22 @@
+.back{
+    background-color: #e93023;
+    width: 98%;
+    height: 45vh;
+    margin-right: 1rem;
+    /* padding-top: 2rem; */
+    border-radius: 15px;
+}
+.swiper{
+    width: 210px !important;
+    height: 100%;
+}
+@media (min-width : 300px){
+    .back {
+        height: 40vh !important;
+    }
+}
+@media (min-width : 1200px){
+    .back {
+        height: 45vh !important;
+    }
+}

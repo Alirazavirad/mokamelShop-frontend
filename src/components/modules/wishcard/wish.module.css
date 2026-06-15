@@ -1,0 +1,14 @@
+@media (min-width : 300px){
+    .crd{
+        width: 90% !important;
+        padding-bottom: 10px;
+        border-bottom: 3px solid #eee;
+    }
+}
+@media (min-width : 1200px){
+    .crd{
+        width: 24% !important;
+        padding-bottom: 10px;
+        border-bottom: auto !important;
+    }
+}

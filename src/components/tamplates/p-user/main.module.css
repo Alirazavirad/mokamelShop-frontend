@@ -1,0 +1,190 @@
+.prof {
+  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 45.6px;
+  border-radius: 10px;
+}
+.details {
+  border-top: 1px solid #dee2e6;
+  display: flex;
+  padding-top: 10px;
+}
+.details1 {
+  display: flex;
+  gap: 70px;
+  margin-top: 10px;
+}
+.img {
+  width: 8rem;
+  padding-right: 2rem;
+  margin-bottom: 2rem;
+}
+.change1 {
+  border-top: 1px solid #dee2e6;
+  display: flex;
+  padding-top: 10px;
+}
+.change {
+  display: flex;
+  gap: 250px;
+  margin-top: 10px;
+}
+.change input {
+  margin-bottom: 0.5rem;
+  width: 30%;
+  border-radius: 7px;
+  border: 1px solid #ced4da;
+  padding: 6px;
+
+}
+.change1 input {
+  margin-bottom: 0.5rem;
+  width: 30%;
+  padding: 6px;
+  border-radius: 7px;
+
+  border: 1px solid #ced4da;
+}
+.file {
+  width: 30%;
+  direction: ltr;
+  border-radius: 7px;
+}
+.file input {
+  width: 100%;
+  margin-top: 5px;
+  padding: 5px;
+}
+@media (min-width : 300px){
+  .prof2{
+    width: 100% !important;
+    /* margin-right: 60px; */
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 45.6px;
+    border-radius: 10px;
+  
+  }
+
+  .smbtn{
+    font-size: 9.3px !important;
+  }
+  .back{
+    width: 100% !important;
+    gap: 12px;
+  }
+  .allback{
+    width: 90% !important;
+  }
+  .main1{
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .dt1{
+    margin-right: 10px;
+  }
+  .details1 p {
+    font-size: 13px;
+  }
+  .details{
+    font-size: 13px;
+    gap: 130px !important;
+  }
+  .img12{
+    display: flex;
+    justify-content: center;
+  }
+  .img12 img {
+    width: 65%;
+    margin-left: 22px;
+  }
+  .change{
+    display: block !important;
+  }
+  .change1{
+    display: block !important;
+  }
+  .change input{
+    width: 90%;
+  }
+  .change1 input{
+    width: 90%;
+  }
+  .file{
+    width: 90%;
+  }
+  .backT{
+    width: 10rem !important;
+    display: none !important;
+  }
+  .backT2{
+    display: block !important;
+  }
+}
+@media (min-width : 1200px){
+  .smbtn{
+    font-size: 16px !important;
+  }
+  .back{
+    width: 100% !important;
+    gap: 15px !important;
+  }
+  .allback{
+    width: 100% !important;
+  }
+  .main1{
+    display: flex;
+    flex-direction: row !important;
+    /* width: 10rem !important; */
+  }
+  .dt1{
+    margin-right: 30px !important;
+    width: 100%;
+  }
+  .details1 p {
+    font-size: 13px;
+  }
+  .details{
+    font-size: 13px;
+    gap: 130px !important;
+  }
+  .prof{
+    width: 70% !important;
+    margin-right: 60px;
+  }
+  .prof2{
+    width: 45% !important;
+    margin-right: 60px;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 45.6px;
+    border-radius: 10px;
+  
+  }
+  .img12{
+    display: flex;
+    justify-content: center;
+  }
+  .img12 img {
+    width: 100%;
+    margin-left: 30px !important;
+  }
+  .change{
+    display: flex !important;
+  }
+  .change1{
+    display: flex !important;
+  }
+  .change input{
+    width: 50%;
+  }
+  .change1 input{
+    width: 50%;
+  }
+  .file{
+    width: 50%;
+  }
+  .backT{
+    width: 100% !important;
+    display: block !important;
+    margin-right: 30px;
+  }
+  .backT2{
+    /* width: 10rem !important; */
+    display: none !important;
+  }
+}

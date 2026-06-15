@@ -1,0 +1,58 @@
+.sidebar{
+    width: 6%;
+    height: 100vh;
+    background-color: #2a2a2d;
+}
+.main{
+    display:  flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 1rem;
+    gap: 5px;
+    align-items: center;
+    /* background: rgba(255, 255, 255, 0.2); */
+    color: #ffffff !important;
+}
+.main p {
+    font-size: 12px;
+}
+.main svg{
+    font-size: 20px;
+}
+.active{
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 15px;
+    margin-right: 0.3rem;
+    margin-left: 0.3rem;
+    margin-top: 0.2rem;
+}
+.lis:hover{
+    background: #896e6e;
+    border-radius: 15px;
+    margin-right: 0.3rem;
+    margin-left: 0.3rem;
+    margin-top: 0.2rem;
+    transition: all ease 0.2s;
+}
+.selected{
+    background: black;
+}
+.click{
+    background: #000000;
+    border-radius: 15px;
+    margin-right: 0.3rem;
+    margin-left: 0.3rem;
+    margin-top: 0.2rem;
+    transition: all ease 0.2s;
+
+}
+@media (min-width : 300px){
+    .sidebar{
+        width: 20% !important;
+    }
+}
+@media (min-width : 1200px){
+    .sidebar{
+        width: 6% !important;
+    }
+}

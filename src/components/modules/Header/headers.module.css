@@ -1,0 +1,7 @@
+.ShowAll{
+    color: rgb(210, 151, 41) !important;
+    font-size: 20px;
+    display: flex;
+    align-items: center ;
+    gap: 10px;
+}

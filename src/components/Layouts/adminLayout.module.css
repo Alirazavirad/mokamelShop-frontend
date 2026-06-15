@@ -1,0 +1,10 @@
+@media (min-width : 300px){
+    .ptb{
+        width: 80%;
+    }
+}
+@media (min-width : 1200px){
+    .ptb{
+        width: 95%;
+    }
+}

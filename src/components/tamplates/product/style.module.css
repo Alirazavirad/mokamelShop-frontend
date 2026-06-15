@@ -1,0 +1,59 @@
+.pr {
+  border: 1px solid #e0e0e6;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px,
+    rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+  margin-right: 40px;
+}
+.check {
+  background: linear-gradient(0deg, #efeff080, #efeff080), #fff;
+  border: 1px solid #e0e0e6;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 10px 36px 0px,
+    rgba(0, 0, 0, 0.06) 0px 0px 0px 1px;
+  border-radius: 10px;
+}
+.swiper {
+  width: 250px !important;
+}
+@media (min-width : 300px){
+  .mPr{
+    display: block !important;
+  }
+  .pr{
+    width: 85% !important;
+    padding-right: 10px !important;
+  }
+  .pr2{
+    width: 91.5% !important;
+    margin-right: 25px !important;
+    margin-top: 15px;
+    margin-left: 10px;
+  }
+  .prc{
+    margin-top: 30px;
+  }
+  .prc p {
+    padding-top: 20px;
+  }
+}
+@media (min-width : 1200px){
+  .mPr{
+    display: flex !important;
+  }
+  .pr{
+    width: 58% !important;
+    padding-right: 30px !important;
+  }
+  .pr2{
+    width: 35% !important;
+    margin-right: 25px !important;
+    margin-top: 15px;
+    margin-left: 10px;
+  }
+  .prc{
+    margin-top: 30px;
+  }
+  .prc p {
+    padding-top: 20px;
+  }
+}

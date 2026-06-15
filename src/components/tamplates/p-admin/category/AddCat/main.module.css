@@ -1,0 +1,47 @@
+.prof {
+  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 45.6px;
+  border-radius: 15px;
+  margin-top: 30px;
+  margin-left: 1rem;
+}
+.input {
+  border: none !important
+  ;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  border-radius: 10px;
+  width: 75%;
+  padding-right: 10px;
+  padding: 6px;
+}
+.input:focus{
+  border: none;
+  outline: none;
+}
+@media (min-width : 300px){
+  .inps{
+    display: block !important;
+    margin-right: 10px !important;
+    width: 100% !important;
+  }
+  .inps label {
+    display: block !important;
+  }
+  .inps input {
+    width: 95% !important;
+    margin-top: 10px !important;
+  }
+}
+@media (min-width : 1200px){
+  .inps{
+    display: flex !important;
+    margin-right: 10px !important;
+    width: 49% !important;
+  }
+  .inps label {
+    display: inline !important;
+  }
+  .inps input {
+    width: 95% !important;
+    margin-top: 10px !important;
+  }
+}
